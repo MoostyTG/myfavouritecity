@@ -121,7 +121,7 @@ body {
 
 .card p {
   color: #000000;
-  font-size: 13px;
+  font-size: 12px;
   margin-bottom: 10px;
 }
 
@@ -293,4 +293,52 @@ body {
 }
 .person-info a {
   color: #175797;
+}
+
+/* 1 декабря, менюшка */
+
+.nav-menu {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.menu-btn {
+  display: none;
+  background: none;
+  border: 1px solid white;
+  color: white;
+  font-size: 18px;
+  padding: 5px 15px;
+  border-radius: 0;
+}
+
+@media (max-width: 768px) {
+  .header {
+    justify-content: space-between;
+    padding: 20px;
+  }
+
+  .menu-btn {
+    display: block;
+  }
+
+  .nav-menu {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    background-color: #124477;
+    padding: 15px 20px;
+    margin-top: 10px;
+    gap: 15px;
+  }
+  .nav-menu.show {
+    display: flex;
+  }
+
+  .person-card {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
 }
