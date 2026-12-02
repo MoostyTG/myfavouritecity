@@ -3,5 +3,5 @@ https://moostytg.github.io/myfavouritecity/bestcity/
 Пункты про паспорт и алгоритмическую задачу 
 https://moostytg.github.io/myfavouritecity/homework/
 
-Контрольная работа 2. Ждём, пока загрузится
+Контрольная работа 2. Сайт книжного магазина
 https://moostytg.github.io/myfavouritecity/bookshop/
