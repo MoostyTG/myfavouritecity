@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Орион</title>
+  <title>Доставка</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -14,22 +14,39 @@
   <button class="menu-btn" id="menu-btn">☰ Меню</button>
   
   <nav class="nav-menu" id="nav-menu">
-    <a href="index.html" class="link active">Главная</a>
+    <a href="index.html" class="link">Главная</a>
     <a href="catalog.html" class="link">Каталог</a>
-    <a href="delivery.html" class="link">Доставка</a>
+    <a href="delivery.html" class="link link active">Доставка</a>
     <a href="contacts.html" class="link">Контакты</a>
   </nav>
   </header>
 
-  <section class="about-text">
-    <h2 class="section-title">Добро пожаловать в «Орион»</h2>
-    <p>&nbsp;</p>
-    <p>Мы верим, что хорошая книга способна изменить жизнь, подарить новые эмоции и открыть неизведанные горизонты. В нашем магазине собрана тщательно отобранная коллекция произведений: от непревзойденной классики, проверенной временем, до захватывающих новинок современных авторов.</p>
-    <p>Независимо от того, ищете ли вы интеллектуальную прозу для долгих вечеров, научно-популярную литературу для расширения кругозора или яркие книги для детей — в «Орионе» вы обязательно найдете то, что придется вам по душе. Мы гордимся тем, что предлагаем не просто книги, а настоящие истории, которые остаются с вами навсегда.</p>
-    <p>Почему выбирают нас? Мы ценим ваше время и комфорт. Наши опытные консультанты всегда готовы помочь с выбором, а система быстрой доставки гарантирует, что долгожданная книга окажется в ваших руках в кратчайшие сроки. Кроме того, мы регулярно радуем наших читателей приятными скидками, бонусами и специальными предложениями.</p>
-    <p>Присоединяйтесь к нашему сообществу книголюбов! Откройте для себя новые миры, погрузитесь в увлекательные сюжеты и позвольте себе роскошь чтения. «Орион» — это больше, чем книжный магазин, это место, где рождается вдохновение.</p>
-  </section>
 
+  <main class="container">
+    <h1 class="page-title">Рассчитайте стоимость доставки</h1>
+    
+    <form action="https://www.bing.com/search?" id="UserEnter" name="UserEnter" target="_blank" class="simple-form">
+        <input type="hidden" name="q" value="isk">
+        <p>Введите номер телефона <br><input type="tel" name="phone" pattern="[0-9]{11}" value="89000000000"></p>
+        <p>Введите адрес электронной почты <br><input type="email" name="email" value="bookshop@orion.ru"></p>
+        <p>Укажите, сколько книг вы хотите заказать <br><input type="number" name="number" value="2"></p>
+        <p>
+            <select name="city" id="city-select">
+                <option value="msk">Москва</option>
+                <option value="bl-mo">Ближайшее Подмосковье</option>
+                <option value="dl-mo">Дальнее Подмосковье</option>
+            </select>
+        </p>
+        <p>Выберите тип доставки <br>
+            <input type="radio" name="del" value="0" id="del-normal" checked> Обычная доставка 
+            <input type="radio" name="del" value="1" id="del-express"> Экспресс-доставка
+        </p>
+        <p>Введите промокод <br><input id="promokod" type="text" name="promo" value="PRIZE"></p>
+        <p>
+            <input type="Submit" name="submit" value="Отправить">
+        </p>
+    </form>
+  </main>
     <script src="./js/menu.js"></script>
 </body>
 </html>
