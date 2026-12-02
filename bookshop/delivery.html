@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Доставка</title>
+  <title>Зарубежная литература</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -15,38 +15,19 @@
   
   <nav class="nav-menu" id="nav-menu">
     <a href="index.html" class="link">Главная</a>
-    <a href="catalog.html" class="link">Каталог</a>
-    <a href="delivery.html" class="link link active">Доставка</a>
+    <a href="catalog.html" class="link active">Каталог</a>
+    <a href="delivery.html" class="link">Доставка</a>
     <a href="contacts.html" class="link">Контакты</a>
   </nav>
   </header>
 
-
   <main class="container">
-    <h1 class="page-title">Рассчитайте стоимость доставки</h1>
-    
-    <form action="https://www.bing.com/search?" id="UserEnter" name="UserEnter" target="_blank" class="simple-form">
-        <input type="hidden" name="q" value="isk">
-        <p>Введите номер телефона <br><input type="tel" name="phone" pattern="[0-9]{11}" value="89000000000"></p>
-        <p>Введите адрес электронной почты <br><input type="email" name="email" value="bookshop@orion.ru"></p>
-        <p>Укажите, сколько книг вы хотите заказать <br><input type="number" name="number" value="2"></p>
-        <p>
-            <select name="city" id="city-select">
-                <option value="msk">Москва</option>
-                <option value="bl-mo">Ближайшее Подмосковье</option>
-                <option value="dl-mo">Дальнее Подмосковье</option>
-            </select>
-        </p>
-        <p>Выберите тип доставки <br>
-            <input type="radio" name="del" value="0" id="del-normal" checked> Обычная доставка 
-            <input type="radio" name="del" value="1" id="del-express"> Экспресс-доставка
-        </p>
-        <p>Введите промокод <br><input id="promokod" type="text" name="promo" value="PRIZE"></p>
-        <p>
-            <input type="Submit" name="submit" value="Отправить">
-        </p>
-    </form>
+    <h1 class="page-title">Зарубежная литература</h1>
+    <div class="grid" id="books-grid">
+    </div>
   </main>
-    <script src="./js/menu.js"></script>
+  
+  <script src="./js/menu.js"></script>
+  <script src="./js/foreign.js"></script>
 </body>
 </html>
